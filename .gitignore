@@ -1,1 +1,9 @@
 .idea/
+scripts/
+IDEA.md
+ILLUSTRATIONS.md
+
+*.out
+*.log
+*.aux
+
